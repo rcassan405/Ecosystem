@@ -21,3 +21,10 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Cuatro escenarios de ecosistema comparables.
 - Control de metabolismo y simulación paso a paso.
 - Indicador de biodiversidad y tiempo simulado.
+
+## Novedades v3
+
+- Pradera, humedal y desierto con tasas de regeneración distintas.
+- Estadísticas acumuladas de nacimientos y bajas animales.
+- Exportar imagen del estado actual.
+- Tema claro/oscuro independiente, con preferencia local.
