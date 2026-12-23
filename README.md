@@ -1,0 +1,17 @@
+# Ecosystem
+
+Observa cómo una población de plantas, herbívoros y depredadores cambia al alterar los recursos del entorno.
+
+## Funciones
+ - Poblaciones interactivas con energía y reproducción.
+ - Simulación de recursos y evolución temporal.
+ - Gráfica de las últimas 200 muestras y exportación CSV.
+
+## Ejecutar
+Abre index.html en un navegador moderno o sirve esta carpeta mediante un servidor estático. No necesita instalar dependencias.
+
+## Publicar
+Sube los archivos a un repositorio propio. En Settings → Pages, selecciona Deploy from a branch, main y / (root).
+
+## Tecnología
+HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corresponde. No requiere claves ni servicios externos.
