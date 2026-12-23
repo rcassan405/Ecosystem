@@ -28,3 +28,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Estadísticas acumuladas de nacimientos y bajas animales.
 - Exportar imagen del estado actual.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Mediciones persistentes, avance experimental de 250 pasos y comparación exportable a CSV.
