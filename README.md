@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Mediciones persistentes, avance experimental de 250 pasos y comparación exportable a CSV.
+
+## Versión 5
+
+Simulación reproducible con semilla y comparación de parámetros controlados.
+
+Biblioteca de hasta 12 espacios locales: Población, experimentos y condiciones. Carga y deshacer carga.
